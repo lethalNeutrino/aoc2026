@@ -1,0 +1,10 @@
+# AoC asks that puzzle inputs/text not be redistributed
+input.txt
+sample.txt
+.aoc-session
+.direnv/
+.worktrees/
+node_modules/
+# roc build outputs
+day*/main
+scripts/aoc
