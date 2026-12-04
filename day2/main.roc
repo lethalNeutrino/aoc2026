@@ -16,18 +16,6 @@ color_to_num = |color| {
 	}
 }
 
-color_to_num2 = |color| {
-	match color {
-		Red => 10
-		Orange => 2
-		Yellow => 3
-		Green => 4
-		Blue => 5
-		Violet => 6
-		None => 0
-	}
-}
-
 distance_between = |color1, color2| {
 	if color1 == None or color2 == None {
 		return 0
@@ -72,6 +60,18 @@ part1 = |text, debug| {
 		}
 	}
 	$total
+}
+
+color_to_num2 = |color| {
+	match color {
+		Red => 10
+		Orange => 2
+		Yellow => 3
+		Green => 4
+		Blue => 5
+		Violet => 6
+		None => 0
+	}
 }
 
 color_cmp = |a, b| {
